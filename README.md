@@ -1,4 +1,4 @@
-﻿# CISC7204 Coursework — MC661647
+# CISC7204 Coursework - MC661647
 
 Artefacts for the assignment tasks of CISC7204 Data Science
 (University of Macau), kept separate from the Semester Project product.
