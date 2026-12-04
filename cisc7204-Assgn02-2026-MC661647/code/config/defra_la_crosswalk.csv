@@ -1,0 +1,34 @@
+gss_code,borough_name,zone,inner_london,icb_code,land_area_km2,defra_uwe_code_2013_2020
+E09000001,City of London,Inner London,1,QMF,2.90396,332
+E09000002,Barking and Dagenham,Outer London,0,QMF,36.10784,326
+E09000003,Barnet,Outer London,0,QMJ,86.74837,327
+E09000004,Bexley,Outer London,0,QKK,60.58030000000001,328
+E09000005,Brent,Outer London,0,QRV,43.2327,329
+E09000006,Bromley,Outer London,0,QKK,150.13486999999998,330
+E09000007,Camden,Inner London,1,QMJ,21.789319999999996,331
+E09000008,Croydon,Outer London,0,QWE,86.49441,333
+E09000009,Ealing,Outer London,0,QRV,55.54428,334
+E09000010,Enfield,Outer London,0,QMJ,82.20025,335
+E09000011,Greenwich,Outer London,0,QKK,47.33405,336
+E09000012,Hackney,Inner London,1,QMF,19.04902,337
+E09000013,Hammersmith and Fulham,Inner London,1,QRV,16.39761,338
+E09000014,Haringey,Inner London,1,QMJ,29.59837,339
+E09000015,Harrow,Outer London,0,QRV,50.4633,340
+E09000016,Havering,Outer London,0,QMF,112.34971999999999,341
+E09000017,Hillingdon,Outer London,0,QRV,115.70063,342
+E09000018,Hounslow,Outer London,0,QRV,55.97786,343
+E09000019,Islington,Inner London,1,QMJ,14.85664,344
+E09000020,Kensington and Chelsea,Inner London,1,QRV,12.12385,345
+E09000021,Kingston upon Thames,Outer London,0,QWE,37.26117,346
+E09000022,Lambeth,Inner London,1,QKK,26.81013,347
+E09000023,Lewisham,Inner London,1,QKK,35.14911,348
+E09000024,Merton,Outer London,0,QWE,37.62466,349
+E09000025,Newham,Inner London,1,QMF,36.20169,350
+E09000026,Redbridge,Outer London,0,QMF,56.419250000000005,351
+E09000027,Richmond upon Thames,Outer London,0,QWE,57.406679999999994,352
+E09000028,Southwark,Inner London,1,QKK,28.86201,353
+E09000029,Sutton,Outer London,0,QWE,43.84698,354
+E09000030,Tower Hamlets,Inner London,1,QMF,19.777940000000005,355
+E09000031,Waltham Forest,Outer London,0,QMF,38.80793,356
+E09000032,Wandsworth,Inner London,1,QWE,34.26422,357
+E09000033,Westminster,Inner London,1,QRV,21.48697,358

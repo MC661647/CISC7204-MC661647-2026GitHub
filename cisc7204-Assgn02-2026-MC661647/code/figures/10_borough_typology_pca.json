@@ -1,0 +1,14 @@
+{
+  "figure": "10_borough_typology_pca.png",
+  "figure_sha256": "4baa3576bc9a116b29f7e76cf2b6ac174513afd99c517213c10a9e75a1b0134e",
+  "run_signature": {
+    "mode": "full",
+    "panel_file": "data/processed/london_air_health.csv",
+    "panel_sha256": "92504582e01d630a3057029e569b0dafef6ebe77e3a4c9e056275a081ac3c324",
+    "config_sha256": "d03516dca81b67f5ba0ad7ec806c01307fbf294dc8978d9bdc435d0256629399",
+    "crosswalk_sha256": "af76c6c9a0dccdfb8f15ad6743bc3bfe539daa0ec1e50d5f48daeac422ee12e2"
+  },
+  "generated_utc": "2026-11-29T09:13:46Z",
+  "encoding": "silhouette curve + PCA 2D scatter",
+  "question_answered": "Exploratory borough environmental-health typology"
+}

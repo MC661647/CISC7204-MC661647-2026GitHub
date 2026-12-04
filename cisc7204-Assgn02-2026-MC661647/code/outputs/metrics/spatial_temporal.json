@@ -1,0 +1,312 @@
+{
+  "inner_vs_outer": [
+    {
+      "metric": "pm25_mean",
+      "label": "PM2.5 pop-weighted (\u00b5g/m\u00b3)",
+      "inner_n": 13,
+      "outer_n": 19,
+      "inner_mean": 11.629948717948716,
+      "inner_median": 11.640416666666667,
+      "outer_mean": 10.631532456140352,
+      "outer_median": 10.653775,
+      "diff_mean": 0.9984162618083641,
+      "welch_t": 7.290931632996799,
+      "welch_p": 4.569481587029844e-08,
+      "mannwhitney_u": 238.0,
+      "mannwhitney_p": 1.219270474076286e-05
+    },
+    {
+      "metric": "no2_mean",
+      "label": "NO2 1 km grid (\u00b5g/m\u00b3)",
+      "inner_n": 13,
+      "outer_n": 19,
+      "inner_mean": 28.06109674926667,
+      "inner_median": 27.992093921568625,
+      "outer_mean": 20.081358742960788,
+      "outer_median": 20.350424041666667,
+      "diff_mean": 7.979738006305883,
+      "welch_t": 6.781335845971321,
+      "welch_p": 9.870335336305866e-07,
+      "mannwhitney_u": 240.0,
+      "mannwhitney_p": 8.553022380117454e-06
+    },
+    {
+      "metric": "copd_mean",
+      "label": "COPD emergency admissions (DSR/100k)",
+      "inner_n": 13,
+      "outer_n": 19,
+      "inner_mean": 455.06994585178757,
+      "inner_median": 460.0857829487864,
+      "outer_mean": 324.7064162721728,
+      "outer_median": 327.6065288030919,
+      "diff_mean": 130.36352957961475,
+      "welch_t": 2.9992075396449307,
+      "welch_p": 0.006758629168758988,
+      "mannwhitney_u": 199.0,
+      "mannwhitney_p": 0.004005781262913056
+    },
+    {
+      "metric": "child_asthma_mean",
+      "label": "Childhood asthma admissions (/100k)",
+      "inner_n": 13,
+      "outer_n": 19,
+      "inner_mean": 176.72175005859805,
+      "inner_median": 174.74015442961425,
+      "outer_mean": 166.6664990691933,
+      "outer_median": 159.06500696141111,
+      "diff_mean": 10.055250989404755,
+      "welch_t": 0.7535557670321931,
+      "welch_p": 0.45728308847776444,
+      "mannwhitney_u": 140.0,
+      "mannwhitney_p": 0.5392743800095715
+    },
+    {
+      "metric": "child_lrti_mean",
+      "label": "Child LRTI admissions (/10k)",
+      "inner_n": 13,
+      "outer_n": 19,
+      "inner_mean": 120.22269201153846,
+      "inner_median": 120.30606220666668,
+      "outer_mean": 120.89851197407894,
+      "outer_median": 112.18034105416666,
+      "diff_mean": -0.675819962540487,
+      "welch_t": -0.08061923939473119,
+      "welch_p": 0.9363165930972168,
+      "mannwhitney_u": 131.0,
+      "mannwhitney_p": 0.7882483606685715
+    },
+    {
+      "metric": "resp_mort_mean",
+      "label": "Respiratory mortality (DSR/100k)",
+      "inner_n": 13,
+      "outer_n": 19,
+      "inner_mean": 116.33951227942575,
+      "inner_median": 111.9439499600964,
+      "outer_mean": 113.7750063215064,
+      "outer_median": 115.2448650469161,
+      "diff_mean": 2.5645059579193514,
+      "welch_t": 0.35818950871472804,
+      "welch_p": 0.7232268401814572,
+      "mannwhitney_u": 137.0,
+      "mannwhitney_p": 0.6179186012322198
+    },
+    {
+      "metric": "imd_2019_score",
+      "label": "Deprivation score (IMD 2019)",
+      "inner_n": 13,
+      "outer_n": 19,
+      "inner_mean": 24.94446153846154,
+      "inner_median": 25.811,
+      "outer_mean": 19.14347368421053,
+      "outer_median": 17.203,
+      "diff_mean": 5.800987854251009,
+      "welch_t": 3.146761160871944,
+      "welch_p": 0.0037426882814110057,
+      "mannwhitney_u": 196.0,
+      "mannwhitney_p": 0.005734336688312036
+    },
+    {
+      "metric": "pop_density_mean",
+      "label": "Population density (persons/km\u00b2)",
+      "inner_n": 13,
+      "outer_n": 19,
+      "inner_mean": 12010.517307692307,
+      "inner_median": 11567.833333333334,
+      "outer_mean": 4863.8043859649115,
+      "outer_median": 4822.216666666666,
+      "diff_mean": 7146.712921727396,
+      "welch_t": 9.51890779889519,
+      "welch_p": 1.3682437867805335e-08,
+      "mannwhitney_u": 247.0,
+      "mannwhitney_p": 2.364970758790928e-06
+    }
+  ],
+  "deprivation_tertiles": [
+    {
+      "imd_tertile": "Low deprivation (T1)",
+      "boroughs": 11,
+      "imd_mean": 14.696363636363635,
+      "pm25_mean": 10.479158333333332,
+      "no2_mean": 19.124304128873966,
+      "copd_mean": 285.48590330469847,
+      "child_asthma_mean": 144.95736671284564,
+      "resp_mort_mean": 106.39174567962237,
+      "smoking_mean": 13.767690177634666
+    },
+    {
+      "imd_tertile": "Moderate deprivation (T2)",
+      "boroughs": 10,
+      "imd_mean": 21.883599999999998,
+      "pm25_mean": 11.200695,
+      "no2_mean": 25.5023794694685,
+      "copd_mean": 372.5687712631492,
+      "child_asthma_mean": 171.6266583837282,
+      "resp_mort_mean": 110.72440228939851,
+      "smoking_mean": 14.848201327700295
+    },
+    {
+      "imd_tertile": "High deprivation (T3)",
+      "boroughs": 11,
+      "imd_mean": 27.955272727272725,
+      "pm25_mean": 11.446432575757576,
+      "no2_mean": 25.54081215858391,
+      "copd_mean": 474.4816869328495,
+      "child_asthma_mean": 195.74987412707844,
+      "resp_mort_mean": 126.96232312466586,
+      "smoking_mean": 15.666452154530543
+    }
+  ],
+  "laqn_validation": {
+    "bg_no2_matched_pairs": 240,
+    "bg_no2_pearson_r": 0.687324863805732,
+    "bg_pm25_matched_pairs": 107,
+    "bg_pm25_pearson_r": 0.6267532820572691,
+    "total_unique_stations": 163
+  },
+  "typology": {
+    "chosen_k": 3,
+    "silhouette_at_chosen_k": 0.2871592932235779,
+    "subsample_ari_mean": 0.9533932816858703,
+    "subsample_ari_sd": 0.09466450909521766,
+    "subsample_draws": 20,
+    "subsample_protocol": "configured full fit reference with StandardScaler refitted inside each 80% borough draw",
+    "ward_cophenetic_r": 0.6117120041288782,
+    "pca_explained_variance": [
+      0.5901864691645594,
+      0.22902650173031283
+    ],
+    "sweep": [
+      {
+        "k": 2,
+        "silhouette": 0.34030145906360953,
+        "inertia": 125.5043889864697
+      },
+      {
+        "k": 3,
+        "silhouette": 0.2871592932235779,
+        "inertia": 94.85389905126952
+      },
+      {
+        "k": 4,
+        "silhouette": 0.24875443899094057,
+        "inertia": 78.44895737182192
+      },
+      {
+        "k": 5,
+        "silhouette": 0.2151726015790122,
+        "inertia": 67.89814592780495
+      },
+      {
+        "k": 6,
+        "silhouette": 0.20405086532720934,
+        "inertia": 60.59290212285589
+      }
+    ]
+  },
+  "typology_summary": [
+    {
+      "cluster": 1,
+      "archetype": "C1: Outer suburban, lower pollution & lower COPD burden",
+      "boroughs": 14,
+      "pm25_mean": 10.445622023809523,
+      "no2_mean": 19.022087744121507,
+      "copd_mean": 293.51277265730516,
+      "child_asthma_mean": 153.63755692921578,
+      "imd_mean": 16.64407142857143,
+      "members": "Barnet, Bexley, Bromley, Croydon, Enfield"
+    },
+    {
+      "cluster": 2,
+      "archetype": "C2: Intermediate urban-fringe profile",
+      "boroughs": 8,
+      "pm25_mean": 11.454713541666667,
+      "no2_mean": 27.520486649356027,
+      "copd_mean": 352.53851186334606,
+      "child_asthma_mean": 160.92161010587444,
+      "imd_mean": 22.137625,
+      "members": "Brent, Camden, Ealing, Hammersmith and Fulham, Haringey"
+    },
+    {
+      "cluster": 3,
+      "archetype": "C3: Dense urban / deprived, high pollution & high admission burden",
+      "boroughs": 10,
+      "pm25_mean": 11.531203333333334,
+      "no2_mean": 25.98669522441723,
+      "copd_mean": 515.584429313548,
+      "child_asthma_mean": 202.57475552204306,
+      "imd_mean": 27.788600000000002,
+      "members": "Barking and Dagenham, Greenwich, Hackney, Islington, Lambeth"
+    }
+  ],
+  "covid_break": {
+    "regime_table": [
+      {
+        "regime": "Pre-COVID Baseline (2017-2019)",
+        "pm25_mean": 12.118333333333334,
+        "no2_mean": 24.625678443967967,
+        "copd_dsr_mean": 421.08587916562493,
+        "child_asthma_mean": 189.60085424368117,
+        "child_lrti_mean": 132.83085955125,
+        "resp_mort_mean": 123.41708375,
+        "london_all_resp_dsr_mean": 1390.7873299999999
+      },
+      {
+        "regime": "Acute Lockdown Year (2020)",
+        "pm25_mean": 9.581028125,
+        "no2_mean": 19.63985545507927,
+        "copd_dsr_mean": 213.93074185371705,
+        "child_asthma_mean": 77.86413736492565,
+        "child_lrti_mean": 21.5509950703125,
+        "resp_mort_mean": 104.15884500000001,
+        "london_all_resp_dsr_mean": 600.63505
+      },
+      {
+        "regime": "Second Pandemic Year (2021)",
+        "pm25_mean": 8.699534374999999,
+        "no2_mean": 20.810077822523006,
+        "copd_dsr_mean": 297.976515830679,
+        "child_asthma_mean": 143.97869600289147,
+        "child_lrti_mean": 138.6573983403125,
+        "resp_mort_mean": 88.129664375,
+        "london_all_resp_dsr_mean": 922.22795
+      },
+      {
+        "regime": "Post-COVID ULEZ Era (2022-2024)",
+        "pm25_mean": 8.945580208333334,
+        "no2_mean": 18.691569490967535,
+        "copd_dsr_mean": 304.3904322013914,
+        "child_asthma_mean": 153.61255211819534,
+        "child_lrti_mean": 160.09694447916667,
+        "resp_mort_mean": 100.86070298847783,
+        "london_all_resp_dsr_mean": 1120.7947933333332
+      }
+    ],
+    "pct_change_2020_vs_2017_2019": {
+      "pm25_mean": -20.937740682162023,
+      "no2_mean": -20.246439099061526,
+      "copd_dsr_mean": -49.1954604895283,
+      "child_asthma_mean": -58.932602030973904,
+      "child_lrti_mean": -83.77561122233234,
+      "resp_mort_mean": -15.604192033098489,
+      "london_all_resp_dsr_mean": -56.81330732283849
+    }
+  },
+  "run_signature": {
+    "mode": "full",
+    "panel_file": "data/processed/london_air_health.csv",
+    "panel_sha256": "92504582e01d630a3057029e569b0dafef6ebe77e3a4c9e056275a081ac3c324",
+    "config_sha256": "d03516dca81b67f5ba0ad7ec806c01307fbf294dc8978d9bdc435d0256629399",
+    "crosswalk_sha256": "af76c6c9a0dccdfb8f15ad6743bc3bfe539daa0ec1e50d5f48daeac422ee12e2"
+  },
+  "generated_utc": "2026-11-29T09:08:03Z",
+  "artifact_sha256": {
+    "outputs/tables/borough_12yr_summary.csv": "9d10e16f8b70204493e67e474a3a20c138048d21fd9fd66b19ca2effce7e789a",
+    "outputs/tables/inner_vs_outer_comparison.csv": "f5d92654230ce1360c9159b3e66db8f48633523be8a302fb04fb658ef5bf23fb",
+    "outputs/tables/deprivation_tertile_summary.csv": "3d2239302312ae4597591dc12ee9512618d839b13e75e28fba8c765687d4bc6f",
+    "outputs/tables/laqn_station_vs_defra_by_year.csv": "44c219a378f40625638ce21c247fc2a54dbc60dfb535e6a895f828c427f29e0e",
+    "outputs/tables/borough_typology_assignments.csv": "c86ff6d5c63609395027d20c75d60cfea38c48ae7784bdc30472d1448113a34d",
+    "outputs/tables/borough_typology_summary.csv": "a7f53c0533d8143cb98fe74bbac942a4da73c3ba129006954bb1c7ad7d2eb2a8",
+    "outputs/tables/who_uk_compliance_by_year.csv": "30737164eae3c37f59bfb5ddddd3307babb1997bc1d80f5100cd366cdc04cf58",
+    "outputs/tables/covid_regime_comparison.csv": "fa107636d7e7b682fd045f4734f04af4ebdd60c63c65e5664aa481b9f2fee63c"
+  }
+}

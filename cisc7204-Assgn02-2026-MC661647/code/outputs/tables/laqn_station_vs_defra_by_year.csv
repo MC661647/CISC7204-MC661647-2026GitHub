@@ -1,0 +1,69 @@
+year,species,site_group,measured_mean,measured_median,n_stations
+2013,NO2,Roadside / Kerbside,63.470588235294116,57.0,51
+2013,NO2,Urban Background / Suburban,36.0,34.0,32
+2013,PM10,Roadside / Kerbside,28.41304347826087,29.0,46
+2013,PM10,Urban Background / Suburban,20.36,20.0,25
+2014,NO2,Roadside / Kerbside,64.75,57.5,52
+2014,NO2,Urban Background / Suburban,35.84375,34.5,32
+2014,PM10,Roadside / Kerbside,26.195652173913043,26.5,46
+2014,PM10,Urban Background / Suburban,19.0,19.0,25
+2015,NO2,Roadside / Kerbside,60.735849056603776,53.0,53
+2015,NO2,Urban Background / Suburban,31.483870967741936,29.0,31
+2015,PM10,Roadside / Kerbside,23.5625,23.0,48
+2015,PM10,Urban Background / Suburban,17.391304347826086,17.0,23
+2015,PM25,Roadside / Kerbside,14.538461538461538,15.0,13
+2015,PM25,Urban Background / Suburban,11.3,11.0,10
+2016,NO2,Roadside / Kerbside,60.85454545454545,57.0,55
+2016,NO2,Urban Background / Suburban,33.03333333333333,32.5,30
+2016,PM10,Roadside / Kerbside,24.108695652173914,23.0,46
+2016,PM10,Urban Background / Suburban,18.17391304347826,18.0,23
+2016,PM25,Roadside / Kerbside,15.76923076923077,15.0,13
+2016,PM25,Urban Background / Suburban,12.0,12.0,11
+2017,NO2,Roadside / Kerbside,54.10526315789474,50.0,57
+2017,NO2,Urban Background / Suburban,31.576923076923077,31.0,26
+2017,PM10,Roadside / Kerbside,22.77777777777778,21.0,45
+2017,PM10,Urban Background / Suburban,17.761904761904763,17.0,21
+2017,PM25,Roadside / Kerbside,13.833333333333334,13.5,12
+2017,PM25,Urban Background / Suburban,11.909090909090908,12.0,11
+2018,NO2,Roadside / Kerbside,49.724137931034484,46.0,58
+2018,NO2,Urban Background / Suburban,28.88888888888889,28.0,27
+2018,PM10,Roadside / Kerbside,22.75,22.0,48
+2018,PM10,Urban Background / Suburban,17.227272727272727,17.5,22
+2018,PM25,Roadside / Kerbside,13.083333333333334,13.0,12
+2018,PM25,Urban Background / Suburban,10.916666666666666,11.0,12
+2019,NO2,Roadside / Kerbside,45.29032258064516,41.0,62
+2019,NO2,Urban Background / Suburban,27.82758620689655,27.0,29
+2019,PM10,Roadside / Kerbside,21.41176470588235,22.0,51
+2019,PM10,Urban Background / Suburban,16.708333333333332,17.0,24
+2019,PM25,Roadside / Kerbside,12.461538461538462,13.0,13
+2019,PM25,Urban Background / Suburban,10.76923076923077,11.0,13
+2020,NO2,Roadside / Kerbside,33.294117647058826,31.0,68
+2020,NO2,Urban Background / Suburban,20.724137931034484,20.0,29
+2020,PM10,Roadside / Kerbside,18.78846153846154,18.0,52
+2020,PM10,Urban Background / Suburban,15.64,16.0,25
+2020,PM25,Roadside / Kerbside,10.166666666666666,9.5,18
+2020,PM25,Urban Background / Suburban,9.266666666666667,9.0,15
+2021,NO2,Roadside / Kerbside,33.36363636363637,31.0,66
+2021,NO2,Urban Background / Suburban,20.896551724137932,20.0,29
+2021,PM10,Roadside / Kerbside,18.555555555555557,18.5,54
+2021,PM10,Urban Background / Suburban,15.25,15.0,24
+2021,PM25,Roadside / Kerbside,10.416666666666666,10.0,24
+2021,PM25,Urban Background / Suburban,9.4375,9.0,16
+2022,NO2,Roadside / Kerbside,32.42253521126761,30.0,71
+2022,NO2,Urban Background / Suburban,19.724137931034484,20.0,29
+2022,PM10,Roadside / Kerbside,19.178571428571427,18.0,56
+2022,PM10,Urban Background / Suburban,16.130434782608695,15.0,23
+2022,PM25,Roadside / Kerbside,11.071428571428571,10.5,28
+2022,PM25,Urban Background / Suburban,9.631578947368421,9.0,19
+2023,NO2,Roadside / Kerbside,29.11764705882353,27.0,68
+2023,NO2,Urban Background / Suburban,17.85185185185185,17.0,27
+2023,PM10,Roadside / Kerbside,17.274509803921568,17.0,51
+2023,PM10,Urban Background / Suburban,13.947368421052632,13.0,19
+2023,PM25,Roadside / Kerbside,9.2,9.0,30
+2023,PM25,Urban Background / Suburban,8.38888888888889,8.0,18
+2024,NO2,Roadside / Kerbside,26.0,25.0,59
+2024,NO2,Urban Background / Suburban,16.09090909090909,15.0,22
+2024,PM10,Roadside / Kerbside,16.644444444444446,16.0,45
+2024,PM10,Urban Background / Suburban,13.071428571428571,13.0,14
+2024,PM25,Roadside / Kerbside,9.125,9.0,32
+2024,PM25,Urban Background / Suburban,8.076923076923077,8.0,13

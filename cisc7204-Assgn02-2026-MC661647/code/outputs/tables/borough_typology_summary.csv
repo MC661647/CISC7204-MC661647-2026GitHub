@@ -1,0 +1,4 @@
+cluster,archetype,boroughs,pm25_mean,no2_mean,copd_mean,child_asthma_mean,imd_mean,members
+1,"C1: Outer suburban, lower pollution & lower COPD burden",14,10.445622023809523,19.022087744121507,293.51277265730516,153.63755692921578,16.64407142857143,"Barnet, Bexley, Bromley, Croydon, Enfield"
+2,C2: Intermediate urban-fringe profile,8,11.454713541666667,27.520486649356027,352.53851186334606,160.92161010587444,22.137625,"Brent, Camden, Ealing, Hammersmith and Fulham, Haringey"
+3,"C3: Dense urban / deprived, high pollution & high admission burden",10,11.531203333333334,25.98669522441723,515.584429313548,202.57475552204306,27.788600000000002,"Barking and Dagenham, Greenwich, Hackney, Islington, Lambeth"

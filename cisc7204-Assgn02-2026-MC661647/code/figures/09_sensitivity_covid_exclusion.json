@@ -1,0 +1,14 @@
+{
+  "figure": "09_sensitivity_covid_exclusion.png",
+  "figure_sha256": "2b57fa3d82f60d24adbcbb7c459b6689280cd582bcfddd2a316e22a78b1e36d2",
+  "run_signature": {
+    "mode": "full",
+    "panel_file": "data/processed/london_air_health.csv",
+    "panel_sha256": "92504582e01d630a3057029e569b0dafef6ebe77e3a4c9e056275a081ac3c324",
+    "config_sha256": "d03516dca81b67f5ba0ad7ec806c01307fbf294dc8978d9bdc435d0256629399",
+    "crosswalk_sha256": "af76c6c9a0dccdfb8f15ad6743bc3bfe539daa0ec1e50d5f48daeac422ee12e2"
+  },
+  "generated_utc": "2026-11-29T09:13:45Z",
+  "encoding": "grouped specification interval plot",
+  "question_answered": "COVID-19 & exposure metric sensitivity"
+}

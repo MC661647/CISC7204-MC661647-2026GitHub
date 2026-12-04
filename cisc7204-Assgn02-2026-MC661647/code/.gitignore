@@ -1,0 +1,21 @@
+# Byte-compiled / caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Raw bulk grids (>390 MB, re-downloadable and pinned in data/checksums.sha256)
+data/raw/defra_grids/*.csv
+data/raw/ohid_fingertips/*.csv
+data/raw/london_datastore/*.zip
+data/raw/london_datastore/gis_extracted/
+
+# Sample / fixture runtime outputs
+data/sample/*.csv
+outputs/tables/sample/
+outputs/metrics/sample/
+figures/sample/
+
+# OS files
+.DS_Store
+Thumbs.db

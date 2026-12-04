@@ -1,0 +1,29 @@
+{
+  "label": "panel_full",
+  "total_rows": 396,
+  "authorities_total": 33,
+  "analytic_boroughs": 32,
+  "analytic_rows": 384,
+  "year_min": 2013,
+  "year_max": 2024,
+  "duplicate_rate": 0.0,
+  "city_of_london_suppressed_rows": 12,
+  "copd_analytic_non_null": 352,
+  "copd_analytic_expected_2013_2023": 352,
+  "child_asthma_analytic_non_null": 383,
+  "child_asthma_suppressed_cells": 1,
+  "child_lrti_analytic_non_null": 384,
+  "resp_mort_analytic_non_null": 384,
+  "defra_vs_ohid_pm25_max_abs_diff": 5e-05,
+  "run_signature": {
+    "mode": "full",
+    "panel_file": "data/processed/london_air_health.csv",
+    "panel_sha256": "92504582e01d630a3057029e569b0dafef6ebe77e3a4c9e056275a081ac3c324",
+    "config_sha256": "d03516dca81b67f5ba0ad7ec806c01307fbf294dc8978d9bdc435d0256629399",
+    "crosswalk_sha256": "af76c6c9a0dccdfb8f15ad6743bc3bfe539daa0ec1e50d5f48daeac422ee12e2"
+  },
+  "generated_utc": "2026-11-29T09:08:02Z",
+  "artifact_sha256": {
+    "outputs/tables/annual_panel_summary.csv": "88a4e828ba8eb89412e5e890705628ac4f46d59d4767c2f85db905c988243784"
+  }
+}

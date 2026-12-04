@@ -1,0 +1,14 @@
+{
+  "figure": "04_inner_outer_gradient.png",
+  "figure_sha256": "6d3f1e7a76dcf8d4b8ad9342bd66be66acf715472c0274d29cce1a82ee3f1d5e",
+  "run_signature": {
+    "mode": "full",
+    "panel_file": "data/processed/london_air_health.csv",
+    "panel_sha256": "92504582e01d630a3057029e569b0dafef6ebe77e3a4c9e056275a081ac3c324",
+    "config_sha256": "d03516dca81b67f5ba0ad7ec806c01307fbf294dc8978d9bdc435d0256629399",
+    "crosswalk_sha256": "af76c6c9a0dccdfb8f15ad6743bc3bfe539daa0ec1e50d5f48daeac422ee12e2"
+  },
+  "generated_utc": "2026-11-29T09:13:44Z",
+  "encoding": "sorted horizontal bars from zero + direct labels",
+  "question_answered": "Cross-borough spatial inequality"
+}

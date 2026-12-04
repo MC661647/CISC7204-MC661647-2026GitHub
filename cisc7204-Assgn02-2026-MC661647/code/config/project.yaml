@@ -1,0 +1,33 @@
+project:
+  course: "CISC7204 Data Science and Data Visualisation"
+  team: "Class K — Pair 14"
+  version: "1.0.0"
+  protocol: "audit-verified-v1.0"
+  seed: 20261129
+  years:
+    start: 2013
+    end: 2024
+  covid_years: [2020, 2021]
+
+thresholds:
+  who_2021_pm25_ugm3: 5.0
+  who_it4_uk_2040_pm25_ugm3: 10.0
+  uk_annual_limit_pm25_ugm3: 20.0
+  who_2021_no2_ugm3: 10.0
+  uk_annual_limit_no2_ugm3: 40.0
+  who_2021_pm10_ugm3: 15.0
+  uk_annual_limit_pm10_ugm3: 40.0
+
+reference_levels:
+  zone: "Outer London"
+  year: 2013
+  covid_regime: 0
+
+clustering:
+  k_min: 2
+  k_max: 6
+  subsample_fraction: 0.80
+  subsample_draws: 20
+
+bootstrap:
+  reps: 500
